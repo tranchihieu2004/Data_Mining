@@ -1,0 +1,7 @@
+step,low risk,mid risk,high risk,total
+raw,406,336,272,1014
+filtered,379,319,261,959
+deduplicated,217,101,105,423
+iqr,191,65,24,280
+relabelled,196,60,24,280
+balanced,196,196,196,588

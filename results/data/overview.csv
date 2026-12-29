@@ -1,0 +1,6 @@
+stage,rows,columns,missing_cells,duplicate_rows
+0_uci,1014,7,0,562
+1_raw,1014,8,1013,553
+2_filtered,959,7,0,536
+3_cleaned,280,7,0,3
+4_balanced,588,7,0,3

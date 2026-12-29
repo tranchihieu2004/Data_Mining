@@ -1,12 +1,18 @@
-from flask import Flask, render_template, request
+"""Flask web app for maternal health risk prediction."""
+from pathlib import Path
+
 import joblib
 import numpy as np
+from flask import Flask, render_template, request
+
+MODEL_DIR = Path(__file__).resolve().parents[1] / "models" / "final"
 
 app = Flask(__name__)
 
 # Load model và scaler
-model = joblib.load('best_model_rf.pkl')  # hoặc best_model_knn.pkl
-scaler = joblib.load('scaler.pkl')        # scaler đã lưu khi huấn luyện
+model = joblib.load(MODEL_DIR / "random_forest.pkl")
+scaler = joblib.load(MODEL_DIR / "scaler.pkl")
+
 
 @app.route('/', methods=['GET', 'POST'])
 def home():
@@ -17,7 +23,7 @@ def home():
             systolic = float(request.form.get('systolic', 110))
             diastolic = float(request.form.get('diastolic', 70))
             bs = float(request.form.get('bs', 5))
-            temp = float(request.form.get('bodytemp', 98.6))
+            temp = float(request.form.get('bodytemp', 98.6))   # °F (form đổi °C sang °F)
             hr = float(request.form.get('heartrate', 80))
 
             input_data = np.array([[age, systolic, diastolic, bs, temp, hr]])
@@ -32,9 +38,3 @@ def home():
             prediction_text = f"❌ Lỗi: {str(e)}"
 
     return render_template('index.html', prediction_text=prediction_text)
-
-import os
-
-if __name__ == "__main__":
-    port = int(os.environ.get("PORT", 5000))  # lấy PORT từ hệ thống Render
-    app.run(host="0.0.0.0", port=port)

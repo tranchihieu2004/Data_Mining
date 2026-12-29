@@ -1,0 +1,6 @@
+model,test_accuracy,test_rows
+knn,0.855932,118
+naive_bayes,0.838983,118
+random_forest,0.881356,118
+mlp,0.872881,118
+logistic_regression (own split),0.817391,115

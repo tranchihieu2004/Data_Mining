@@ -1,0 +1,4 @@
+evaluation,accuracy
+"test set, scaled once (correct)",0.881356
+"test set, scaled twice (bug in original script)",0.330508
+all rows including training data,0.897959

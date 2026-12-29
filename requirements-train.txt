@@ -1,0 +1,7 @@
+# Data pipeline, training and evaluation (Python 3.12). Use a separate virtualenv.
+numpy==2.1.3
+pandas==3.1.2
+scikit-learn==1.6.1
+joblib==1.6.0
+matplotlib==3.11.2
+tensorflow-cpu==2.22.1

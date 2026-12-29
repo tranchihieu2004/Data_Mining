@@ -1,0 +1,9 @@
+,dtype,missing,missing_pct,unique
+RiskLevel,str,0,0,5
+Age,int64,0,0,51
+SystolicBP,float64,3,0.3,19
+DiastolicBP,int64,0,0,16
+BS,float64,0,0,29
+Sex,str,1010,99.61,2
+BodyTemp,float64,0,0,8
+HeartRate,int64,0,0,16

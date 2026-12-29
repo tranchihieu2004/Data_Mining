@@ -1,0 +1,6 @@
+RiskLevel,Age,SystolicBP,DiastolicBP,BS,Sex,BodyTemp,HeartRate
+high risk,25,130,80,15,Female,98,86
+high risk,35,140,90,13,,98,70
+high risk,29,90,70,8,,100,80
+high risk,30,140,85,7,,98,70
+low risk,35,120,60,6.1,,98,76

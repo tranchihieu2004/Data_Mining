@@ -1,0 +1,4 @@
+class,precision,recall,f1
+high risk,1.00,0.96,0.98
+low risk,0.78,0.94,0.86
+mid risk,0.93,0.78,0.85

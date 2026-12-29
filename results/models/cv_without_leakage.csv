@@ -1,0 +1,7 @@
+model,accuracy,accuracy_std,f1_macro,recall_high_risk,rows
+majority class,0.51305,0.0384736,0.22578,0,423
+logistic regression,0.666251,0.0208809,0.53314,0.629937,423
+knn (k=9),0.664405,0.0386765,0.573702,0.67909,423
+naive bayes,0.645548,0.0400885,0.533601,0.54376,423
+"random forest (140 trees, depth 3)",0.720951,0.0350138,0.585835,0.795408,423
+"random forest (90 trees, depth 13)",0.704296,0.0207785,0.635498,0.771897,423

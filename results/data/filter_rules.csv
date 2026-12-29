@@ -1,0 +1,10 @@
+rule,rows
+Sex = male,1
+"Age outside [12, 55]",49
+"SystolicBP outside [70, 200]",0
+SystolicBP missing,3
+"DiastolicBP outside [40, 130]",0
+"BS outside [2, 20]",0
+"BodyTemp outside [80, 110]",0
+"HeartRate outside [40, 170]",2
+total rows removed,55

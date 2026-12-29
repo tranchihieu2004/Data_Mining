@@ -1,0 +1,4 @@
+,predicted high risk,predicted low risk,predicted mid risk
+actual high risk,68,4,6
+actual low risk,3,98,13
+actual mid risk,5,11,80

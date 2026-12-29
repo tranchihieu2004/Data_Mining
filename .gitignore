@@ -1,17 +1,20 @@
-# Thư mục và file không cần push
 __pycache__/
 *.pyc
 
-# Môi trường ảo
 venv/
 env/
+.venv/
 
-# IDE (VSCode, PyCharm...)
 .vscode/
 .idea/
-
-# Hệ điều hành
 .DS_Store
 
-# File mô hình
-*.pkl
+# Original working files (contain a Name column) - keep local only
+archive/
+
+# Outputs of re-runs
+models/retrained/
+data/processed/03_balanced_regenerated.csv
+
+# Course report and slides (contain student IDs) - keep local only
+docs/

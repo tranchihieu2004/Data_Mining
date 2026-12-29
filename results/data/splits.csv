@@ -1,0 +1,6 @@
+split,rows,low risk,mid risk,high risk
+experiments_test,118,39,40,39
+experiments_train,376,125,126,125
+experiments_val,94,32,30,32
+final_test,288,114,96,78
+final_train,671,265,223,183

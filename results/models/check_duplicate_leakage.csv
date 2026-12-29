@@ -1,0 +1,3 @@
+test_rows_that_are,rows,accuracy
+copies of a training row,214,0.892523
+not seen in training,74,0.743243

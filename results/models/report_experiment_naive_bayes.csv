@@ -1,0 +1,6 @@
+,precision,recall,f1-score,support
+high risk,1,0.871795,0.931507,39
+low risk,0.684211,1,0.8125,39
+mid risk,0.962963,0.65,0.776119,40
+macro avg,0.882391,0.840598,0.840042,118
+weighted avg,0.883074,0.838983,0.8395,118

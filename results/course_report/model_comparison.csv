@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1
+Random Forest,0.8983,0.909,0.898,0.899
+KNN,0.8814,0.892,0.881,0.881
+MLP,0.8701,0.882,0.870,0.870
+Naive Bayes,0.8418,0.882,0.842,0.844

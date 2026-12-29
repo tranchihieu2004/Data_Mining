@@ -1,0 +1,7 @@
+feature,q1,q3,lower,upper,rows_outside
+Age,19,35,-5,59,0
+SystolicBP,90,120,45,165,0
+DiastolicBP,65,90,27.5,127.5,0
+BS,6.9,7.9,5.4,9.4,64
+BodyTemp,98,98,98,98,95
+HeartRate,70,80,55,95,0
